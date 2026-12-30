@@ -8,7 +8,7 @@
 
 <p align="center">
 <!-- After deployment, set your URL and move the next line outside this comment:
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-b6f178?style=for-the-badge" alt="Portfolio"/></a>
+<a href="[YOUR_PORTFOLIO_URL](https://portfolio-2-0-pi-sepia.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-Visit-b6f178?style=for-the-badge" alt="Portfolio"/></a>
 -->
 <a href="https://linkedin.com/in/alish-christian-786409347"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:christianalish07@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
